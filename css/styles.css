@@ -806,7 +806,7 @@ body:has(#undangan.is-locked) .music-status {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 12px 18px;
-  margin: 12px auto 0;
+  margin: 12px auto 50px;
 }
 
 .countdown-item {
@@ -888,11 +888,10 @@ body:has(#undangan.is-locked) .music-status {
 .event-paper {
   position: relative;
   z-index: 1;
-  min-height: 140svh;
   width: 100%;
   max-width: 390px;
   align-self: center;
-  padding: 70px 31px 30px;
+  padding: 70px 31px 185px;
   color: var(--ink);
   text-align: center;
   background: url("../assets/image/paper.png") center / 140% 100% no-repeat;
@@ -983,7 +982,7 @@ body:has(#undangan.is-locked) .music-status {
   z-index: 2;
   width: calc(60% + var(--schedule-side-padding) + var(--schedule-side-padding));
   height: 0;
-  margin-top: -230px;
+  margin-top: -245px;
   margin-bottom: 255px;
   margin-left: calc(10px - var(--schedule-side-padding));
   pointer-events: none;
@@ -1035,7 +1034,7 @@ body:has(#undangan.is-locked) .music-status {
   position: absolute;
   z-index: 2;
   top: -80% !important;
-  margin-top: -25px;
+  margin-top: -35px;
   right: -58%;
   width: 80%;
   filter: drop-shadow(0 4px 7px rgba(20, 5, 7, .35));
@@ -1154,7 +1153,9 @@ body:has(#undangan.is-locked) .music-status {
 .swatch-green i { background: #0e4b31; }
 
 .story {
-  min-height: 112svh;
+  min-height: 0;
+  justify-content: flex-start;
+  padding: 48px 27px 48px;
   background-image: url("../assets/image/bg-flower.jpg");
   background-size: cover;
   background-position: center;
@@ -1175,23 +1176,36 @@ body:has(#undangan.is-locked) .music-status {
 }
 
 .story-flower-one {
-  top: 32%;
+  top: 28%;
   width: 20%;
   right: 10%;
 }
 
 .story-flower-two {
   top: 48%;
-  width: 45%;
+  width: 42%;
   left: 2%;
   transform: rotate(-29deg);
+  filter: drop-shadow(0 2px 8px rgba(243, 231, 208, .65));
 }
 
 .story-flower-three {
-  top: 75%;
+  top: 73%;
+  right: -5%;
   width: 50%;
-  right: 1%;
   transform: rotate(18deg);
+}
+
+@media (max-width: 360px) {
+  .story-flower-three {
+    top: 76%;
+  }
+}
+
+@media (min-width: 420px) {
+  .story-flower-three {
+    top: 71%;
+  }
 }
 
 
@@ -1227,9 +1241,9 @@ body:has(#undangan.is-locked) .music-status {
 
 .story-note {
   position: relative;
-  width: 50%;
+  width: calc(50% - 6px);
   min-height: 142px;
-  padding: 20px 18px;
+  padding: 20px 12px;
   color: var(--ink);
   text-align: center;
   background: url("../assets/image/paper.png") center / 140% 100% no-repeat;
@@ -1303,10 +1317,11 @@ body:has(#undangan.is-locked) .music-status {
 .gift-list {
   position: absolute;
   top: 20%;
-  left: 29%;
+  left: 50%;
   z-index: 2;
   display: grid;
   gap: 17px;
+  transform: translateX(-50%);
 }
 
 .gift-item {
@@ -1592,10 +1607,10 @@ body:has(#undangan.is-locked) .music-status {
 
 .closing-portrait {
   position: absolute;
-  top: 18%;
-  left: 28%;
-  width: 44%;
-  height: 60%;
+  top: 16%;
+  left: 25%;
+  width: 50%;
+  height: 68%;
   display: block;
   border-radius: 90px 90px 0 0;
   object-fit: cover;
