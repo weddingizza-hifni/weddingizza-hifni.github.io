@@ -507,7 +507,7 @@ rsvpResponseFrame.addEventListener("load", () => {
   finishRsvpRequest();
 
   formFeedback.textContent =
-    "Respons server sudah diterima. Silakan periksa hasil penyimpanan RSVP.";
+    "Diterima, Terikasih atas konfirmasi Anda.";
 
   showToast(
     "Pengiriman RSVP selesai. Terima kasih!"
